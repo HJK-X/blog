@@ -23,7 +23,9 @@
 {{- end }}
     {{ partialCached "header.html" . .Page -}}
     <main class="main">
-        {{- .Content }}
+        <div class="post-content home-content">
+            {{- .Content }}
+        </div>
     </main>
     {{ partialCached "footer.html" . .Layout .Kind (.Param "hideFooter") (.Param "ShowCodeCopyButtons") -}}
 </body>

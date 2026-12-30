@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="system-ui, sans-serif" font-size="15" text-anchor="middle">
+  <rect width="760" height="400" rx="10" fill="#f8f9fb"/>
+  <g fill="none" stroke="#5b6475" stroke-width="2">
+    <path d="M190 70H290M470 70H570M330 105V165M430 105V135H635V175"/>
+  </g>
+  <g fill="#fff" stroke="#5b6475" stroke-width="1.5">
+    <rect x="40" y="40" width="150" height="60" rx="8"/>
+    <rect x="570" y="40" width="150" height="60" rx="8"/>
+  </g>
+  <rect x="290" y="35" width="180" height="70" rx="8" fill="#e3e9ff" stroke="#3f5bdc" stroke-width="2"/>
+  <rect x="30" y="165" width="470" height="210" rx="10" fill="#eef6f0" stroke="#267a4d" stroke-width="1.5"/>
+  <rect x="540" y="175" width="190" height="140" rx="10" fill="#fdf1ec" stroke="#b3532f" stroke-width="1.5"/>
+  <rect x="50" y="205" width="270" height="150" rx="8" fill="#fff" stroke="#267a4d"/>
+  <rect x="340" y="205" width="140" height="60" rx="8" fill="#fff" stroke="#267a4d"/>
+  <g fill="#eef1f6" stroke="#9aa3b2">
+    <rect x="65" y="245" width="115" height="42" rx="6"/><rect x="190" y="245" width="115" height="42" rx="6"/>
+    <rect x="65" y="299" width="115" height="42" rx="6"/><rect x="190" y="299" width="115" height="42" rx="6"/>
+  </g>
+  <g fill="#1c2029">
+    <text x="115" y="75">Home network</text><text x="645" y="75">Tailscale</text>
+    <text x="380" y="65" font-weight="600">Raspberry Pi router</text><text x="380" y="88" font-size="13">firewall, NAT, DNS</text>
+    <text x="75" y="190" font-weight="600">Lab</text><text x="635" y="205" font-weight="600">IoT</text>
+    <text x="635" y="245">Smart devices</text><text x="635" y="275" font-size="13">no internet access</text>
+    <text x="185" y="230" font-weight="600">Proxmox cluster</text>
+    <text x="122" y="271">Forgejo</text><text x="247" y="271">Trilium</text><text x="122" y="325">Shelf</text><text x="247" y="325">Tandem</text>
+    <text x="410" y="231">Backup server</text><text x="410" y="252" font-size="13">NixOS, ZFS</text>
+  </g>
+</svg>

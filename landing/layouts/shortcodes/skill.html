@@ -1,0 +1,10 @@
+{{- /* Usage: skill name="Terraform" percent="85" fills 85% of five stars */ -}}
+{{- $percent := int (.Get "percent") -}}
+<details class="skill">
+<summary><span class="skill-name">{{ .Get "name" }}</span><span class="skill-stars" role="img" aria-label="{{ div $percent 20.0 }} out of 5 stars">
+{{- range slice "empty" "full" }}<span class="{{ . }}"{{ if eq . "full" }} style="width: {{ $percent }}%"{{ end }}>
+{{- range seq 5 }}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.9-4.8 4.6 1.2 6.6L12 17.5l-5.9 3.2 1.2-6.6L2.5 9.5l6.6-.9z"/></svg>{{ end -}}
+</span>{{ end -}}
+</span></summary>
+<div class="skill-details">{{ .Inner | markdownify }}</div>
+</details>
